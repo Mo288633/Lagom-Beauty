@@ -3,30 +3,30 @@ import ServicePage from "./ServicePage";
 export default function G5Massage() {
   return (
     <ServicePage
-      title="G5 Massage"
-      whatsappMessage="Hi! I'd like to book a G5 massage. When do you have openings?"
-      price="from ₺700"
-      duration="30–45 min"
+      title="G5 Masaj"
+      whatsappMessage="Merhaba! G5 masaj randevusu almak istiyorum. Müsait saatleriniz neler?"
+      price="başlayan ₺700"
+      duration="30–45 dk"
       image="/generated_images/service-g5-massage.webp"
-      description="A rhythmic machine massage that works into tight muscles and leaves the body feeling lighter. Ideal when you want deep release without a heavy manual session."
+      description="Sıkı kaslara ritmik cihaz masajı; vücudu daha hafif ve rahat hissettirir. Ağır manuel seans istemeden derin gevşeme arayanlar için ideal."
       includes={[
-        "Brief consultation on focus areas",
-        "G5 vibration massage for targeted zones",
-        "Circulation-boosting rhythmic technique",
-        "Light stretch or cool-down as needed",
+        "Odak bölgeleri için kısa danışmanlık",
+        "Hedef bölgelere G5 titreşim masajı",
+        "Dolaşımı destekleyen ritmik teknik",
+        "Gerektiğinde hafif esneme veya soğuma",
       ]}
       reviews={[
         {
           name: "Rana F.",
           initials: "RF",
           quote:
-            "My shoulders felt noticeably looser after one session. Powerful but never uncomfortable.",
+            "Tek seanstan sonra omuzlarım belirgin şekilde rahatladı. Güçlü ama hiç rahatsız etmedi.",
         },
         {
           name: "Hana W.",
           initials: "HW",
           quote:
-            "Perfect midweek reset. Quick, effective, and I left feeling lighter through my back.",
+            "Hafta ortası için mükemmel bir yenilenme. Hızlı, etkili; sırtım hafiflemiş hissederek çıktım.",
         },
       ]}
     />

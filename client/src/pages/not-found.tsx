@@ -41,15 +41,14 @@ export default function NotFound() {
           className="mb-4 font-serif text-3xl font-semibold leading-[1.15] tracking-[-0.01em] text-cream animate-fade-in-up stagger-2 md:text-4xl"
           data-testid="text-not-found-title"
         >
-          Page not found
+          Sayfa bulunamadı
         </h1>
 
         <p
           className="mb-10 max-w-md text-base leading-relaxed text-cream/70 animate-fade-in-up stagger-3 md:text-lg"
           data-testid="text-not-found-description"
         >
-          This page has wandered off. Let&apos;s take you back to something
-          beautiful.
+          Bu sayfa kaybolmuş gibi. Sizi tekrar güzel bir yere götürelim.
         </p>
 
         <Link
@@ -62,7 +61,7 @@ export default function NotFound() {
             strokeWidth={2}
             aria-hidden
           />
-          <span className="leading-none">Back home</span>
+          <span className="leading-none">Ana sayfaya dön</span>
         </Link>
       </div>
     </div>

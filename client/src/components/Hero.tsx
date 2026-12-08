@@ -24,7 +24,7 @@ export default function Hero() {
       {/* Mobile: image height. Large screens: fill the viewport */}
       <img
         src="/salon-hero.jpg"
-        alt="Lagom Beauty salon interior in Afyonkarahisar"
+        alt="Afyonkarahisar'daki Lagom Beauty salon iç mekânı"
         className="block h-auto w-full lg:absolute lg:inset-0 lg:h-full lg:w-full lg:object-cover lg:object-[center_28%]"
       />
 
@@ -61,14 +61,14 @@ export default function Hero() {
             className="mb-5 font-serif text-2xl font-semibold leading-snug tracking-[-0.01em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)] animate-fade-in-up stagger-2 sm:text-3xl md:text-4xl"
             data-testid="text-hero-title"
           >
-            Beauty Salon in Afyonkarahisar
+            Afyonkarahisar&apos;da Güzellik Salonu
           </h1>
           <p
             className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-white/80 animate-fade-in-up stagger-3 md:text-lg"
             data-testid="text-hero-description"
           >
-            Gel manicures, skincare, lash lifts, laser hair removal, and
-            wellness treatments in a calm, refined space.
+            Jel manikür, cilt bakımı, kirpik lifting, lazer epilasyon ve
+            wellness uygulamaları — sakin, özenli bir mekânda.
           </p>
           <div className="flex justify-center animate-fade-in-up stagger-4">
             <LiquidGlassButton
@@ -86,7 +86,7 @@ export default function Hero() {
               onClick={() => scrollToSection("services")}
               data-testid="button-view-services"
             >
-              View Services
+              Hizmetleri Gör
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-300 ease-out group-hover:translate-x-1"
                 strokeWidth={2}

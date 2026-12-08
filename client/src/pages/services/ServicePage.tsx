@@ -29,7 +29,7 @@ export type ServicePageProps = {
 
 function StarRating({ rating = 5 }: { rating?: number }) {
   return (
-    <div className="flex items-center gap-0.5" aria-label={`${rating} out of 5 stars`}>
+    <div className="flex items-center gap-0.5" aria-label={`5 üzerinden ${rating} yıldız`}>
       {Array.from({ length: 5 }, (_, i) => (
         <Star
           key={i}
@@ -63,7 +63,7 @@ export default function ServicePage({
           <Link
             href="/"
             className="absolute left-4 top-4 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/35 text-white backdrop-blur-sm transition hover:bg-black/50 md:left-5 md:top-5"
-            aria-label="Go back"
+            aria-label="Geri dön"
             data-testid="button-service-back"
           >
             <ArrowLeft className="h-5 w-5" aria-hidden />
@@ -113,7 +113,7 @@ export default function ServicePage({
           {/* What's included */}
           <section className="mt-12 animate-fade-in-up stagger-2 md:mt-14">
             <h2 className="font-serif text-2xl font-semibold leading-snug tracking-[-0.01em] text-foreground md:text-[1.75rem]">
-              What&apos;s included
+              Neler dahil
             </h2>
 
             <ul
@@ -137,7 +137,7 @@ export default function ServicePage({
           {reviews.length > 0 && (
             <section className="mt-12 animate-fade-in-up stagger-3 md:mt-14">
               <h2 className="font-serif text-2xl font-semibold leading-snug tracking-[-0.01em] text-foreground md:text-[1.75rem]">
-                Customer Reviews
+                Müşteri Yorumları
               </h2>
 
               <div className="mt-5 space-y-4 md:mt-6 md:space-y-5">
@@ -185,7 +185,7 @@ export default function ServicePage({
             data-testid="button-service-whatsapp"
           >
             <SiWhatsapp className="size-[1.1em] shrink-0" aria-hidden />
-            <span className="leading-none">Book on WhatsApp</span>
+            <span className="leading-none">WhatsApp ile Randevu</span>
           </a>
         </div>
       </div>

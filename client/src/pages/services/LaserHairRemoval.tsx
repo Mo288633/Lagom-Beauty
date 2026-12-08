@@ -3,30 +3,30 @@ import ServicePage from "./ServicePage";
 export default function LaserHairRemoval() {
   return (
     <ServicePage
-      title="Laser Hair Removal"
-      whatsappMessage="Hi! I'm interested in laser hair removal. Can we book a consultation or first session?"
-      price="from ₺1.500"
-      duration="15–60 min"
+      title="Lazer Epilasyon"
+      whatsappMessage="Merhaba! Lazer epilasyonla ilgileniyorum. Danışmanlık veya ilk seans için randevu alabilir miyiz?"
+      price="başlayan ₺1.500"
+      duration="15–60 dk"
       image="/generated_images/service-laser-hair-removal.jpg"
-      description="A light-based treatment that reduces unwanted hair, so skin stays smoother between visits. Sessions are tailored to the area and your comfort, with clear guidance for lasting results."
+      description="İstenmeyen tüyleri azaltan ışık tabanlı uygulama; seanslar arasında cilt daha pürüzsüz kalır. Bölgeye ve konforunuza göre uyarlanır, kalıcı sonuç için net rehberlik sunulur."
       includes={[
-        "Consultation & skin/hair assessment",
-        "Targeted laser session for chosen area",
-        "Cooling & soothing post-care",
-        "Treatment plan for progressive reduction",
+        "Danışmanlık ile cilt ve tüy değerlendirmesi",
+        "Seçilen bölgeye hedefli lazer seansı",
+        "Soğutma ve yatıştırıcı sonrası bakım",
+        "Aşamalı azalma için tedavi planı",
       ]}
       reviews={[
         {
           name: "Yasmin B.",
           initials: "YB",
           quote:
-            "Professional and careful. Each session has been comfortable, and I’m already seeing less regrowth.",
+            "Profesyonel ve dikkatli. Her seans rahat geçiyor; yeniden çıkışlar şimdiden azaldı.",
         },
         {
           name: "Dina S.",
           initials: "DS",
           quote:
-            "Clear explanations, gentle technique, and results that make the series worth it.",
+            "Açık açıklamalar, nazik teknik ve seriyi değerli kılan sonuçlar.",
         },
       ]}
     />

@@ -14,169 +14,169 @@ export default function Privacy() {
             className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to Home
+            Ana Sayfaya Dön
           </Link>
         </div>
       </header>
 
       <main className="container mx-auto px-4 py-16 max-w-4xl">
         <h1 className="mb-4 font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.01em] md:text-5xl">
-          Privacy Policy
+          Gizlilik Politikası
         </h1>
-        <p className="text-muted-foreground mb-8">Last updated: December 8, 2026</p>
+        <p className="text-muted-foreground mb-8">Son güncelleme: 8 Aralık 2026</p>
 
         <div className="prose prose-slate max-w-none space-y-8">
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">1. Introduction</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">1. Giriş</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Welcome to Lagom Beauty ("we," "our," or "us"). We are committed to protecting your personal
-              information and your right to privacy. This Privacy Policy explains how we collect, use, disclose,
-              and safeguard your information when you visit our website and use our services.
+              Lagom Beauty&apos;ye (&quot;biz,&quot; &quot;bizim&quot; veya &quot;bize&quot;) hoş geldiniz. Kişisel
+              bilgilerinizi ve gizlilik hakkınızı korumaya kararlıyız. Bu Gizlilik Politikası, web sitemizi
+              ziyaret ettiğinizde ve hizmetlerimizi kullandığınızda bilgilerinizi nasıl topladığımızı,
+              kullandığımızı, paylaştığımızı ve koruduğumuzu açıklar.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">2. Information We Collect</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">2. Topladığımız Bilgiler</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              We collect information that you provide directly to us when you:
+              Aşağıdaki durumlarda bize doğrudan sağladığınız bilgileri toplarız:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li>Book an appointment by phone or in person</li>
-              <li>Contact us via phone, email, or contact form</li>
-              <li>Subscribe to our newsletter or promotional emails</li>
-              <li>Interact with our social media pages</li>
-              <li>Visit our physical salon location</li>
+              <li>Telefonla veya yüz yüze randevu aldığınızda</li>
+              <li>Telefon, e-posta veya iletişim formuyla bize ulaştığınızda</li>
+              <li>Bültenimize veya tanıtım e-postalarımıza abone olduğunuzda</li>
+              <li>Sosyal medya sayfalarımızla etkileşime girdiğinizde</li>
+              <li>Fiziksel salonumuzu ziyaret ettiğinizde</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mt-4">
-              <strong>Personal Information:</strong> Name, email address, phone number, appointment preferences,
-              service history, and payment information.
+              <strong>Kişisel Bilgiler:</strong> Ad, e-posta adresi, telefon numarası, randevu tercihleri,
+              hizmet geçmişi ve ödeme bilgileri.
             </p>
             <p className="text-muted-foreground leading-relaxed mt-2">
-              <strong>Automatically Collected Information:</strong> IP address, browser type, device information,
-              pages visited, and time spent on our website.
+              <strong>Otomatik Toplanan Bilgiler:</strong> IP adresi, tarayıcı türü, cihaz bilgileri,
+              ziyaret edilen sayfalar ve sitemizde geçirilen süre.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">3. How We Use Your Information</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">3. Bilgilerinizi Nasıl Kullanırız</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              We use the information we collect to:
+              Topladığımız bilgileri şu amaçlarla kullanırız:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li>Process and manage your appointments</li>
-              <li>Send appointment confirmations and reminders</li>
-              <li>Communicate with you about our services and promotions</li>
-              <li>Improve our website and services</li>
-              <li>Process payments and prevent fraud</li>
-              <li>Comply with legal obligations</li>
-              <li>Analyze website usage and customer preferences</li>
+              <li>Randevularınızı işlemek ve yönetmek</li>
+              <li>Randevu onayları ve hatırlatmaları göndermek</li>
+              <li>Hizmetlerimiz ve kampanyalarımız hakkında sizinle iletişim kurmak</li>
+              <li>Web sitemizi ve hizmetlerimizi geliştirmek</li>
+              <li>Ödemeleri işlemek ve dolandırıcılığı önlemek</li>
+              <li>Yasal yükümlülüklere uymak</li>
+              <li>Site kullanımını ve müşteri tercihlerini analiz etmek</li>
             </ul>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">4. Information Sharing and Disclosure</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">4. Bilgi Paylaşımı ve Açıklama</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              We do not sell your personal information. We may share your information with:
+              Kişisel bilgilerinizi satmayız. Bilgilerinizi şu taraflarla paylaşabiliriz:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
               <li>
-                <strong>Service Providers:</strong> Third-party companies that help us operate our business
-                (payment processors, email service providers, appointment scheduling systems)
+                <strong>Hizmet Sağlayıcılar:</strong> İşletmemizi yürütmemize yardımcı olan üçüncü taraf
+                şirketler (ödeme işlemcileri, e-posta hizmetleri, randevu sistemleri)
               </li>
               <li>
-                <strong>Legal Requirements:</strong> When required by law or to protect our rights
+                <strong>Yasal Gereklilikler:</strong> Kanun gereği veya haklarımızı korumak için
               </li>
               <li>
-                <strong>Business Transfers:</strong> In connection with a merger, sale, or acquisition
+                <strong>İş Devirleri:</strong> Birleşme, satış veya satın alma kapsamında
               </li>
             </ul>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">5. Data Security</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">5. Veri Güvenliği</h2>
             <p className="text-muted-foreground leading-relaxed">
-              We implement appropriate technical and organizational security measures to protect your personal
-              information against unauthorized access, alteration, disclosure, or destruction. However, no method
-              of transmission over the Internet is 100% secure, and we cannot guarantee absolute security.
+              Kişisel bilgilerinizi yetkisiz erişim, değiştirme, ifşa veya yok edilmeye karşı korumak için
+              uygun teknik ve organizasyonel güvenlik önlemleri uygularız. Ancak internet üzerinden hiçbir
+              iletim yöntemi %100 güvenli değildir ve mutlak güvenliği garanti edemeyiz.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">6. Your Privacy Rights</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">6. Gizlilik Haklarınız</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Under applicable data protection laws, including Turkey&apos;s KVKK (Law No. 6698), you may have
-              the following rights:
+              Türkiye&apos;nin KVKK&apos;sı (6698 sayılı Kanun) dahil geçerli veri koruma yasaları kapsamında
+              aşağıdaki haklara sahip olabilirsiniz:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
               <li>
-                <strong>Access:</strong> Request a copy of the personal information we hold about you
+                <strong>Erişim:</strong> Hakkınızda tuttuğumuz kişisel bilgilerin bir kopyasını talep etmek
               </li>
               <li>
-                <strong>Correction:</strong> Request correction of inaccurate or incomplete information
+                <strong>Düzeltme:</strong> Yanlış veya eksik bilgilerin düzeltilmesini istemek
               </li>
               <li>
-                <strong>Deletion:</strong> Request deletion of your personal information
+                <strong>Silme:</strong> Kişisel bilgilerinizin silinmesini talep etmek
               </li>
               <li>
-                <strong>Opt-Out:</strong> Unsubscribe from marketing communications at any time
+                <strong>Çıkış:</strong> Pazarlama iletişimlerinden istediğiniz zaman abonelikten çıkmak
               </li>
               <li>
-                <strong>Data Portability:</strong> Request a copy of your data in a portable format
+                <strong>Veri Taşınabilirliği:</strong> Verilerinizin taşınabilir formatta bir kopyasını istemek
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mt-4">
-              To exercise these rights, please contact us at info@lagombeautys.com or call 0530 285 42 18.
+              Bu haklarınızı kullanmak için info@lagombeautys.com adresine yazın veya 0530 285 42 18
+              numarasını arayın.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">7. Cookies and Tracking Technologies</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">7. Çerezler ve İzleme Teknolojileri</h2>
             <p className="text-muted-foreground leading-relaxed">
-              We use cookies and similar tracking technologies to enhance your experience on our website.
-              You can control cookies through your browser settings. Please note that disabling cookies may
-              affect the functionality of our website.
+              Web sitemizdeki deneyiminizi geliştirmek için çerezler ve benzer izleme teknolojileri kullanırız.
+              Çerezleri tarayıcı ayarlarınızdan kontrol edebilirsiniz. Çerezleri kapatmanın site işlevlerini
+              etkileyebileceğini unutmayın.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">8. Third-Party Links</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">8. Üçüncü Taraf Bağlantıları</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Our website may contain links to third-party websites. We are not responsible for the privacy
-              practices of these external sites. We encourage you to review their privacy policies before
-              providing any personal information.
+              Sitemiz üçüncü taraf web sitelerine bağlantılar içerebilir. Bu dış sitelerin gizlilik
+              uygulamalarından sorumlu değiliz. Herhangi bir kişisel bilgi vermeden önce onların gizlilik
+              politikalarını incelemenizi öneririz.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">9. Children&apos;s Privacy</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">9. Çocukların Gizliliği</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Our services are not intended for individuals under the age of 13. We do not knowingly collect
-              personal information from children. If you believe we have collected information from a child,
-              please contact us immediately.
+              Hizmetlerimiz 13 yaş altı bireyler için tasarlanmamıştır. Çocuklardan bilerek kişisel bilgi
+              toplamayız. Bir çocuktan bilgi topladığımızı düşünüyorsanız lütfen hemen bizimle iletişime geçin.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">10. Changes to This Privacy Policy</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">10. Bu Gizlilik Politikasındaki Değişiklikler</h2>
             <p className="text-muted-foreground leading-relaxed">
-              We may update this Privacy Policy from time to time. We will notify you of any changes by posting
-              the new Privacy Policy on this page and updating the &quot;Last updated&quot; date. We encourage
-              you to review this Privacy Policy periodically.
+              Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklikleri bu sayfada yeni politikayı
+              yayımlayarak ve &quot;Son güncelleme&quot; tarihini değiştirerek bildiririz. Bu politikayı
+              periyodik olarak gözden geçirmenizi öneririz.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">11. Contact Us</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">11. Bize Ulaşın</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you have any questions or concerns about this Privacy Policy or our privacy practices, please
-              contact us:
+              Bu Gizlilik Politikası veya gizlilik uygulamalarımız hakkında sorularınız varsa lütfen bize ulaşın:
             </p>
             <div className="bg-muted p-6 rounded-lg space-y-2">
               <p className="font-medium">Lagom Beauty</p>
               <p className="text-muted-foreground">Şehit Erdal Hamamcı Cad. No:4/I, Selçuklu</p>
               <p className="text-muted-foreground">03030 Afyonkarahisar, Türkiye</p>
-              <p className="text-muted-foreground">Phone: 0530 285 42 18</p>
-              <p className="text-muted-foreground">Email: info@lagombeautys.com</p>
+              <p className="text-muted-foreground">Telefon: 0530 285 42 18</p>
+              <p className="text-muted-foreground">E-posta: info@lagombeautys.com</p>
             </div>
           </section>
         </div>
@@ -184,13 +184,13 @@ export default function Privacy() {
 
       <footer className="border-t py-8 mt-16">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Lagom Beauty. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Lagom Beauty. Tüm hakları saklıdır.</p>
           <div className="flex justify-center gap-6 mt-4">
             <Link href="/privacy" className="hover:text-foreground transition-colors">
-              Privacy Policy
+              Gizlilik Politikası
             </Link>
             <Link href="/terms" className="hover:text-foreground transition-colors">
-              Terms of Service
+              Kullanım Koşulları
             </Link>
           </div>
         </div>

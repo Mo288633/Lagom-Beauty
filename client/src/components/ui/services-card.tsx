@@ -200,7 +200,7 @@ const CarouselNext = React.forwardRef<
       {...props}
     >
       <ArrowRight className="h-4 w-4" />
-      <span className="sr-only">Next slide</span>
+      <span className="sr-only">Sonraki slayt</span>
     </Button>
   );
 });
@@ -210,7 +210,7 @@ CarouselNext.displayName = "CarouselNext";
 const CarouselDots = ({
   count,
   labels,
-  label = "Slides",
+  label = "Slaytlar",
 }: {
   count: number;
   labels?: string[];
@@ -250,7 +250,7 @@ const CarouselDots = ({
             type="button"
             role="tab"
             aria-selected={active}
-            aria-label={labels?.[index] ?? `Go to slide ${index + 1}`}
+            aria-label={labels?.[index] ?? `Slayt ${index + 1}'e git`}
             onClick={() => api?.scrollTo(index)}
             className={cn(
               "h-1.5 rounded-full transition-all duration-300",
@@ -320,15 +320,15 @@ export const ServiceCard = ({
             </p>
           </div>
           <div className="mt-auto flex flex-col gap-0 pt-1 text-foreground">
-            {service.price.startsWith("from ") && (
+            {service.price.startsWith("başlayan ") && (
               <span className="text-[0.65rem] font-medium uppercase leading-none tracking-[0.18em] text-muted-foreground">
-                from
+                başlayan
               </span>
             )}
             <div className="flex items-baseline justify-between gap-3">
               <span className="text-[0.95rem] font-semibold tabular-nums leading-none sm:text-base">
-                {service.price.startsWith("from ")
-                  ? service.price.slice(5)
+                {service.price.startsWith("başlayan ")
+                  ? service.price.slice("başlayan ".length)
                   : service.price}
               </span>
               <span
@@ -432,7 +432,7 @@ export const ServiceCarousel = ({ services }: { services: Service[] }) => {
         <CarouselDots
           count={services.length}
           labels={services.map((service) => service.title)}
-          label="Service slides"
+          label="Hizmet slaytları"
         />
       </Carousel>
     </div>

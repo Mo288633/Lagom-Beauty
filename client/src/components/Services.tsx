@@ -13,7 +13,7 @@ export default function Services() {
           className="mb-10 font-serif text-left text-4xl font-semibold leading-[1.12] tracking-[-0.01em] text-primary sm:mb-14 md:text-5xl lg:text-6xl"
           data-testid="text-services-title"
         >
-          Our Services
+          Hizmetlerimiz
         </h2>
 
         <ServiceCarousel services={services} />

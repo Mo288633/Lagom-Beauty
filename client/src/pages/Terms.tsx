@@ -14,266 +14,269 @@ export default function Terms() {
             className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to Home
+            Ana Sayfaya Dön
           </Link>
         </div>
       </header>
 
       <main className="container mx-auto px-4 py-16 max-w-4xl">
         <h1 className="mb-4 font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.01em] md:text-5xl">
-          Terms of Service
+          Kullanım Koşulları
         </h1>
-        <p className="text-muted-foreground mb-8">Last updated: December 8, 2026</p>
+        <p className="text-muted-foreground mb-8">Son güncelleme: 8 Aralık 2026</p>
 
         <div className="prose prose-slate max-w-none space-y-8">
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">1. Acceptance of Terms</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">1. Koşulların Kabulü</h2>
             <p className="text-muted-foreground leading-relaxed">
-              By accessing and using the services of Lagom Beauty (&quot;we,&quot; &quot;our,&quot; or
-              &quot;us&quot;), you accept and agree to be bound by these Terms of Service. If you do not agree
-              to these terms, please do not use our services or visit our salon.
+              Lagom Beauty (&quot;biz,&quot; &quot;bizim&quot; veya &quot;bize&quot;) hizmetlerine erişerek
+              ve bunları kullanarak bu Kullanım Koşullarını kabul etmiş ve bunlara bağlı olmayı kabul etmiş
+              sayılırsınız. Bu koşulları kabul etmiyorsanız lütfen hizmetlerimizi kullanmayın veya salonumuzu
+              ziyaret etmeyin.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">2. Services</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">2. Hizmetler</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Lagom Beauty provides luxury beauty and wellness services including but not limited to:
+              Lagom Beauty, aşağıdakilerle sınırlı olmamak üzere lüks güzellik ve wellness hizmetleri sunar:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li>Gel manicures</li>
-              <li>Skincare treatments</li>
-              <li>Lash lifts</li>
-              <li>Laser hair removal</li>
-              <li>G5 massage, passive gymnastics, and lymphatic drainage</li>
+              <li>Jel manikür</li>
+              <li>Cilt bakımı uygulamaları</li>
+              <li>Kirpik lifting</li>
+              <li>Lazer epilasyon</li>
+              <li>G5 masaj, pasif jimnastik ve lenf drenajı</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mt-4">
-              We reserve the right to modify, suspend, or discontinue any service at any time without prior notice.
+              Herhangi bir hizmeti önceden haber vermeksizin değiştirme, askıya alma veya sonlandırma hakkını
+              saklı tutarız.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">3. Appointments and Bookings</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">3. Randevular ve Rezervasyonlar</h2>
             <div className="space-y-4">
               <div>
-                <h3 className="font-semibold mb-2">3.1 Booking Requirements</h3>
+                <h3 className="font-semibold mb-2">3.1 Rezervasyon Gereklilikleri</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Appointments can be booked by phone or in person. You must provide accurate contact information
-                  when booking. We reserve the right to refuse service to anyone.
+                  Randevular telefonla veya yüz yüze alınabilir. Rezervasyon sırasında doğru iletişim bilgileri
+                  vermelisiniz. Herkese hizmet vermeyi reddetme hakkını saklı tutarız.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">3.2 Cancellation Policy</h3>
+                <h3 className="font-semibold mb-2">3.2 İptal Politikası</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Cancellations must be made at least 24 hours in advance. Late cancellations or no-shows may
-                  be subject to a cancellation fee of up to 50% of the service price. Repeated no-shows may
-                  result in a requirement for prepayment or denial of future bookings.
+                  İptaller en az 24 saat önceden yapılmalıdır. Geç iptaller veya gelmeme durumunda hizmet
+                  ücretinin %50&apos;sine kadar iptal ücreti uygulanabilir. Tekrarlayan gelmemeler, peşin ödeme
+                  zorunluluğu veya gelecekteki rezervasyonların reddine yol açabilir.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">3.3 Late Arrivals</h3>
+                <h3 className="font-semibold mb-2">3.3 Geç Kalmalar</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Please arrive on time for your appointment. If you arrive more than 15 minutes late, we may
-                  need to reschedule your appointment or reduce the service time to accommodate other clients.
+                  Lütfen randevunuza zamanında gelin. 15 dakikadan fazla gecikirseniz, diğer misafirleri
+                  aksatmamak için randevunuzu yeniden planlamamız veya hizmet süresini kısaltmamız gerekebilir.
                 </p>
               </div>
             </div>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">4. Pricing and Payment</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">4. Fiyatlandırma ve Ödeme</h2>
             <div className="space-y-4">
               <div>
-                <h3 className="font-semibold mb-2">4.1 Pricing</h3>
+                <h3 className="font-semibold mb-2">4.1 Fiyatlandırma</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  All prices are listed in Turkish Lira (₺) and are subject to change without notice. Prices
-                  displayed on our website, marketing materials, or in-salon are starting prices and may vary
-                  based on the complexity of the service and additional products used.
+                  Tüm fiyatlar Türk Lirası (₺) cinsindendir ve önceden haber verilmeksizin değiştirilebilir.
+                  Web sitemizde, tanıtım materyallerinde veya salonda görünen fiyatlar başlangıç fiyatlarıdır;
+                  hizmetin karmaşıklığına ve kullanılan ek ürünlere göre değişebilir.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">4.2 Payment Methods</h3>
+                <h3 className="font-semibold mb-2">4.2 Ödeme Yöntemleri</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We accept cash and major credit/debit cards. Payment is due at the time of service unless other
-                  arrangements have been made in advance.
+                  Nakit ve başlıca kredi/banka kartlarını kabul ederiz. Aksi önceden kararlaştırılmadıkça ödeme
+                  hizmet anında yapılır.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">4.3 Gratuity</h3>
+                <h3 className="font-semibold mb-2">4.3 Bahşiş</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Gratuity is not included in service prices. Tips are appreciated when you are happy with your
-                  experience.
+                  Bahşiş hizmet fiyatlarına dahil değildir. Deneyiminizden memnun kaldığınızda bahşiş
+                  takdir edilir.
                 </p>
               </div>
             </div>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">5. Health and Safety</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">5. Sağlık ve Güvenlik</h2>
             <div className="space-y-4">
               <div>
-                <h3 className="font-semibold mb-2">5.1 Client Responsibilities</h3>
+                <h3 className="font-semibold mb-2">5.1 Misafir Sorumlulukları</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  You are responsible for disclosing any allergies, skin sensitivities, medical conditions, or
-                  medications that may affect treatments. We are not liable for adverse reactions if you fail to
-                  disclose relevant health information.
+                  Uygulamaları etkileyebilecek alerji, cilt hassasiyeti, tıbbi durum veya ilaçları bildirmek
+                  sizin sorumluluğunuzdadır. İlgili sağlık bilgisini açıklamamanız halinde olumsuz tepkilerden
+                  sorumlu değiliz.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">5.2 Sanitation</h3>
+                <h3 className="font-semibold mb-2">5.2 Hijyen</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We follow strict sanitation and sterilization protocols. All tools are properly sanitized between
-                  clients, and we use disposable items whenever possible.
+                  Sıkı hijyen ve sterilizasyon protokollerine uyarız. Tüm aletler misafirler arasında uygun
+                  şekilde temizlenir; mümkün olduğunca tek kullanımlık ürünler tercih edilir.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">5.3 Refusal of Service</h3>
+                <h3 className="font-semibold mb-2">5.3 Hizmetin Reddi</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We reserve the right to refuse service if we believe a client has an infection, contagious
-                  condition, or if providing the service would be unsafe or harmful.
+                  Misafirin enfeksiyonu veya bulaşıcı bir durumu olduğuna inanıyorsak ya da hizmetin güvenli
+                  olmayacağını düşünüyorsak hizmeti reddetme hakkını saklı tutarız.
                 </p>
               </div>
             </div>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">6. Liability and Warranties</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">6. Sorumluluk ve Garantiler</h2>
             <div className="space-y-4">
               <div>
-                <h3 className="font-semibold mb-2">6.1 Service Guarantee</h3>
+                <h3 className="font-semibold mb-2">6.1 Hizmet Garantisi</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We strive to provide excellent service and quality results. If you are not satisfied with your
-                  service, please notify us within 48 hours, and we will work to resolve the issue. We may offer
-                  a complimentary repair or adjustment at our discretion.
+                  Mükemmel hizmet ve kaliteli sonuç sunmaya çalışırız. Hizmetinizden memnun kalmazsanız lütfen
+                  48 saat içinde bizi bilgilendirin; sorunu çözmek için çalışırız. Takdirimize bağlı olarak ücretsiz
+                  düzeltme veya ayarlama sunabiliriz.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">6.2 Limitation of Liability</h3>
+                <h3 className="font-semibold mb-2">6.2 Sorumluluk Sınırı</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  To the fullest extent permitted by law, Lagom Beauty shall not be liable for any indirect,
-                  incidental, special, consequential, or punitive damages resulting from the use of our services.
-                  Our total liability shall not exceed the amount you paid for the specific service in question.
+                  Yasaların izin verdiği en geniş ölçüde Lagom Beauty, hizmetlerimizin kullanımından kaynaklanan
+                  dolaylı, arızi, özel, sonuçsal veya cezai zararlardan sorumlu değildir. Toplam sorumluluğumuz,
+                  söz konusu belirli hizmet için ödediğiniz tutarı aşamaz.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">6.3 Personal Property</h3>
+                <h3 className="font-semibold mb-2">6.3 Kişisel Eşyalar</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We are not responsible for lost, stolen, or damaged personal items. Please keep valuables secure
-                  and with you at all times.
+                  Kayıp, çalınmış veya hasar görmüş kişisel eşyalardan sorumlu değiliz. Değerli eşyalarınızı
+                  her zaman güvende ve yanınızda tutun.
                 </p>
               </div>
             </div>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">7. Conduct</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">7. Davranış</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              We expect all clients to behave respectfully toward our staff and other clients. We reserve the right
-              to refuse service or ask clients to leave if they:
+              Tüm misafirlerin ekibimize ve diğer misafirlere saygılı davranmasını bekleriz. Aşağıdaki durumlarda
+              hizmeti reddetme veya salonumuzdan ayrılmalarını isteme hakkını saklı tutarız:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li>Are abusive, threatening, or harassing toward staff or other clients</li>
-              <li>Are intoxicated or under the influence of drugs</li>
-              <li>Violate our policies or disrupt the salon environment</li>
-              <li>Engage in inappropriate behavior</li>
+              <li>Personele veya diğer misafirlere hakaret, tehdit veya tacizde bulunmak</li>
+              <li>Alkollü veya uyuşturucu etkisi altında olmak</li>
+              <li>Politikalarımızı ihlal etmek veya salon ortamını bozmak</li>
+              <li>Uygunsuz davranış sergilemek</li>
             </ul>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">8. Intellectual Property</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">8. Fikri Mülkiyet</h2>
             <p className="text-muted-foreground leading-relaxed">
-              All content on our website, including text, graphics, logos, images, and software, is the property
-              of Lagom Beauty or its licensors and is protected by copyright and trademark laws. You may not
-              reproduce, distribute, or create derivative works without our written permission.
+              Web sitemizdeki metin, grafik, logo, görsel ve yazılım dahil tüm içerik Lagom Beauty&apos;nin veya
+              lisans verenlerinin mülkiyetindedir ve telif hakkı ile marka yasalarıyla korunur. Yazılı iznimiz
+              olmadan çoğaltamaz, dağıtamaz veya türev eserler oluşturamazsınız.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">9. Photography and Social Media</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">9. Fotoğraf ve Sosyal Medya</h2>
             <p className="text-muted-foreground leading-relaxed">
-              By visiting our salon, you consent to being photographed for marketing and promotional purposes
-              unless you explicitly opt out. We may share photos of our work (without identifying information) on
-              our website and social media channels. If you do not wish to be photographed, please inform your
-              technician.
+              Salonumuzu ziyaret ederek, açıkça vazgeçmediğiniz sürece pazarlama ve tanıtım amaçlı
+              fotoğraflanmayı kabul etmiş sayılırsınız. Çalışmalarımızın fotoğraflarını (kimlik bilgisi olmadan)
+              web sitemizde ve sosyal medya kanallarımızda paylaşabiliriz. Fotoğraflanmak istemiyorsanız lütfen
+              teknisyeninizi bilgilendirin.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">10. Gift Cards and Promotions</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">10. Hediye Kartları ve Kampanyalar</h2>
             <div className="space-y-4">
               <div>
-                <h3 className="font-semibold mb-2">10.1 Gift Cards</h3>
+                <h3 className="font-semibold mb-2">10.1 Hediye Kartları</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Gift cards are non-refundable and cannot be redeemed for cash except where required by law.
-                  Lost or stolen gift cards cannot be replaced. Gift cards have no expiration date.
+                  Hediye kartları iade edilemez ve yasaca zorunlu olmadığı sürece nakde çevrilemez. Kayıp veya
+                  çalınmış hediye kartları değiştirilmez. Hediye kartlarının son kullanma tarihi yoktur.
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2">10.2 Promotions</h3>
+                <h3 className="font-semibold mb-2">10.2 Kampanyalar</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Promotional offers cannot be combined with other discounts unless explicitly stated. We reserve
-                  the right to modify or cancel promotions at any time.
+                  Kampanya teklifleri, açıkça belirtilmedikçe diğer indirimlerle birleştirilemez. Kampanyaları
+                  istediğimiz zaman değiştirme veya iptal etme hakkını saklı tutarız.
                 </p>
               </div>
             </div>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">11. Privacy</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">11. Gizlilik</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Your use of our services is also governed by our Privacy Policy. Please review our{" "}
+              Hizmetlerimizi kullanımınız ayrıca Gizlilik Politikamızla da düzenlenir. Kişisel bilgilerinizi
+              nasıl topladığımızı, kullandığımızı ve koruduğumuzu anlamak için lütfen{" "}
               <Link href="/privacy" className="text-primary hover:underline">
-                Privacy Policy
+                Gizlilik Politikamızı
               </Link>{" "}
-              to understand how we collect, use, and protect your personal information.
+              inceleyin.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">12. Modifications to Terms</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">12. Koşullarda Değişiklik</h2>
             <p className="text-muted-foreground leading-relaxed">
-              We reserve the right to modify these Terms of Service at any time. Changes will be effective
-              immediately upon posting to our website. Your continued use of our services after changes are posted
-              constitutes your acceptance of the modified terms.
+              Bu Kullanım Koşullarını istediğimiz zaman değiştirme hakkını saklı tutarız. Değişiklikler sitemize
+              yayımlanır yayımlanmaz yürürlüğe girer. Değişikliklerden sonra hizmetlerimizi kullanmaya devam
+              etmeniz, güncellenmiş koşulları kabul ettiğiniz anlamına gelir.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">13. Governing Law</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">13. Geçerli Hukuk</h2>
             <p className="text-muted-foreground leading-relaxed">
-              These Terms of Service shall be governed by and construed in accordance with the laws of the Republic
-              of Türkiye. Any disputes arising from these terms or your use of our services shall be resolved in
-              the courts of Afyonkarahisar, Türkiye.
+              Bu Kullanım Koşulları Türkiye Cumhuriyeti yasalarına göre yönetilir ve yorumlanır. Bu koşullardan
+              veya hizmetlerimizi kullanımınızdan doğan uyuşmazlıklar Afyonkarahisar, Türkiye mahkemelerinde
+              çözülür.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">14. Severability</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">14. Bölünebilirlik</h2>
             <p className="text-muted-foreground leading-relaxed">
-              If any provision of these Terms of Service is found to be unenforceable or invalid, that provision
-              shall be limited or eliminated to the minimum extent necessary so that these terms shall otherwise
-              remain in full force and effect.
+              Bu Kullanım Koşullarının herhangi bir hükmü uygulanamaz veya geçersiz bulunursa, o hüküm gerekli
+              minimum ölçüde sınırlandırılır veya çıkarılır; böylece koşullar diğer yönleriyle tam olarak
+              yürürlükte kalır.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">15. Contact Information</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">15. İletişim Bilgileri</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you have any questions about these Terms of Service, please contact us:
+              Bu Kullanım Koşulları hakkında sorularınız varsa lütfen bize ulaşın:
             </p>
             <div className="bg-muted p-6 rounded-lg space-y-2">
               <p className="font-medium">Lagom Beauty</p>
               <p className="text-muted-foreground">Şehit Erdal Hamamcı Cad. No:4/I, Selçuklu</p>
               <p className="text-muted-foreground">03030 Afyonkarahisar, Türkiye</p>
-              <p className="text-muted-foreground">Phone: 0530 285 42 18</p>
-              <p className="text-muted-foreground">Email: info@lagombeautys.com</p>
+              <p className="text-muted-foreground">Telefon: 0530 285 42 18</p>
+              <p className="text-muted-foreground">E-posta: info@lagombeautys.com</p>
             </div>
           </section>
 
           <section className="bg-muted p-6 rounded-lg">
             <p className="text-sm text-muted-foreground leading-relaxed">
-              <strong>Acknowledgment:</strong> By using our services, you acknowledge that you have read,
-              understood, and agree to be bound by these Terms of Service.
+              <strong>Onay:</strong> Hizmetlerimizi kullanarak bu Kullanım Koşullarını okuduğunuzu,
+              anladığınızı ve bunlara bağlı olmayı kabul ettiğinizi beyan etmiş sayılırsınız.
             </p>
           </section>
         </div>
@@ -281,13 +284,13 @@ export default function Terms() {
 
       <footer className="border-t py-8 mt-16">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Lagom Beauty. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Lagom Beauty. Tüm hakları saklıdır.</p>
           <div className="flex justify-center gap-6 mt-4">
             <Link href="/privacy" className="hover:text-foreground transition-colors">
-              Privacy Policy
+              Gizlilik Politikası
             </Link>
             <Link href="/terms" className="hover:text-foreground transition-colors">
-              Terms of Service
+              Kullanım Koşulları
             </Link>
           </div>
         </div>

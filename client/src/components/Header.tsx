@@ -74,7 +74,7 @@ export default function Header() {
   };
 
   const navItems = [
-    { label: "Contact", id: "contact", onClick: () => goToSection("contact") },
+    { label: "İletişim", id: "contact", onClick: () => goToSection("contact") },
   ];
 
   // Off-home pages have light backgrounds — keep the solid header style.
@@ -127,7 +127,7 @@ export default function Header() {
                   }`}
                   data-testid="link-nav-services"
                 >
-                  Services
+                  Hizmetler
                   <ChevronDown
                     className={`h-3.5 w-3.5 transition-transform duration-300 ${
                       isServicesOpen ? "rotate-180" : ""
@@ -194,7 +194,7 @@ export default function Header() {
               }`}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               data-testid="button-mobile-menu"
-              aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+              aria-label={isMobileMenuOpen ? "Menüyü kapat" : "Menüyü aç"}
             >
               {isMobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
@@ -212,7 +212,7 @@ export default function Header() {
                   className="flex w-full items-center justify-between py-3 text-left font-serif text-lg text-foreground transition-colors hover:text-primary"
                   data-testid="link-mobile-services"
                 >
-                  Services
+                  Hizmetler
                   <ChevronDown
                     className={`h-4 w-4 text-muted-foreground transition-transform duration-300 ${
                       isMobileServicesOpen ? "rotate-180" : ""

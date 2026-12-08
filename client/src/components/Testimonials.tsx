@@ -56,7 +56,7 @@ function StarRating({
   return (
     <div
       className="flex items-center gap-0.5"
-      aria-label={`${rating} out of 5 stars`}
+      aria-label={`5 üzerinden ${rating} yıldız`}
     >
       {Array.from({ length: 5 }, (_, i) => (
         <Star
@@ -117,15 +117,15 @@ export default function Testimonials() {
             className="mb-4 font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.01em] text-primary animate-fade-in-up md:text-5xl lg:text-6xl"
             data-testid="text-testimonials-title"
           >
-            Kind Words
+            Nazik Sözler
           </h2>
           <p
             className="text-base leading-relaxed text-muted-foreground animate-fade-in-up stagger-2 md:text-lg"
             data-testid="text-testimonials-subtitle"
           >
-            Over{" "}
+            Misafirlerimizden{" "}
             <span className="font-semibold text-foreground">{REVIEW_COUNT}+</span>{" "}
-            reviews on <GoogleWord /> from our clients{" "}
+            <GoogleWord /> yorumu{" "}
           </p>
           <div
             className="mt-4 flex items-center justify-start gap-2.5 animate-fade-in-up stagger-3"
@@ -190,7 +190,7 @@ export default function Testimonials() {
             <CarouselDots
               count={testimonials.length}
               labels={testimonials.map((item) => item.name)}
-              label="Testimonial slides"
+              label="Yorum slaytları"
             />
           </Carousel>
         </div>

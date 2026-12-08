@@ -3,30 +3,30 @@ import ServicePage from "./ServicePage";
 export default function LymphaticDrainage() {
   return (
     <ServicePage
-      title="Lymphatic Drainage"
-      whatsappMessage="Hi! I'd like to book a lymphatic drainage massage. Are you available soon?"
-      price="from ₺950"
-      duration="60–75 min"
+      title="Lenf Drenajı"
+      whatsappMessage="Merhaba! Lenf drenajı masajı randevusu almak istiyorum. Yakın zamanda müsaitliğiniz var mı?"
+      price="başlayan ₺950"
+      duration="60–75 dk"
       image="/generated_images/service-lymphatic-drainage.jpg"
-      description="A light, rhythmic massage that encourages fluid movement and eases a heavy, puffy feeling. Soft pressure, steady rhythm — designed to leave you lighter and calmer."
+      description="Sıvı dolaşımını destekleyen hafif, ritmik masaj; ağır ve şişkin hissi yatıştırır. Yumuşak baskı, düzenli ritim — sizi daha hafif ve sakin bırakmak için tasarlandı."
       includes={[
-        "Consultation for focus areas & concerns",
-        "Gentle lymphatic massage sequence",
-        "Attention to face, neck, or body as needed",
-        "Hydration & aftercare guidance",
+        "Odak bölgeler ve şikayetler için danışmanlık",
+        "Nazik lenfatik masaj sekansı",
+        "İhtiyaca göre yüz, boyun veya vücut çalışması",
+        "Nemlenme ve sonrası bakım rehberi",
       ]}
       reviews={[
         {
           name: "Farah M.",
           initials: "FM",
           quote:
-            "My face looked less puffy the same evening. Soft technique, deeply relaxing atmosphere.",
+            "Aynı akşam yüzüm daha az şişkin görünüyordu. Yumuşak teknik, derinlemesine rahatlatıcı atmosfer.",
         },
         {
           name: "Olivia P.",
           initials: "OP",
           quote:
-            "I booked for post-travel swelling and left feeling lighter. Will make this a regular ritual.",
+            "Seyahat sonrası şişkinlik için geldim, daha hafif hissederek çıktım. Düzenli ritüelim olacak.",
         },
       ]}
     />

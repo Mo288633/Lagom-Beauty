@@ -5,23 +5,23 @@ import { cn } from "@/lib/utils";
 const galleryImages = [
   {
     src: "/generated_images/gallery-storefront-winter.png",
-    alt: "Lagom Beauty storefront in winter with snow-covered bushes",
+    alt: "Kışın karlı çalılarla Lagom Beauty vitrini",
   },
   {
     src: "/generated_images/gallery-lounge.png",
-    alt: "Lagom Beauty lounge with navy seating and natural light",
+    alt: "Lacivert oturma alanları ve doğal ışıkla Lagom Beauty lounge",
   },
   {
     src: "/generated_images/gallery-nail-station.png",
-    alt: "Manicure stations with navy chairs and gold accents",
+    alt: "Lacivert koltuklar ve altın detaylarla manikür istasyonları",
   },
   {
     src: "/generated_images/gallery-treatment-room.png",
-    alt: "Treatment room with skincare equipment and product shelves",
+    alt: "Cilt bakım ekipmanı ve ürün raflarıyla tedavi odası",
   },
   {
     src: "/generated_images/gallery-team.png",
-    alt: "Lagom Beauty team posing together outside the salon",
+    alt: "Lagom Beauty ekibi salonun önünde birlikte",
   },
 ];
 
@@ -124,7 +124,7 @@ export function GallerySlider({
       style={{ perspective: prefersReducedMotion ? undefined : 1400 }}
       role="region"
       aria-roledescription="carousel"
-      aria-label="Salon gallery cover flow"
+      aria-label="Salon galeri kapak akışı"
       data-testid="section-gallery"
     >
       <motion.div

@@ -4,27 +4,27 @@ import { GallerySlider } from "@/components/Gallery";
 
 const WHATSAPP_NUMBER = "905302854218";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi, I'd like to book an appointment.",
+  "Merhaba, randevu almak istiyorum.",
 )}`;
 
 const details = [
   {
     icon: Phone,
-    label: "Phone",
+    label: "Telefon",
     value: "0530 285 42 18",
-    hint: "Call for appointments",
+    hint: "Randevu için arayın",
     href: "tel:+905302854218",
     testId: "link-contact-phone",
   },
   {
     icon: Clock,
-    label: "Hours",
-    value: "Mon–Sat · 9AM – 8PM",
+    label: "Çalışma Saatleri",
+    value: "Pzt–Cmt · 09:00 – 20:00",
     testId: "text-contact-hours",
   },
   {
     icon: MapPin,
-    label: "Address",
+    label: "Adres",
     value: "Şehit Erdal Hamamcı Cad. No:4/I",
     hint: "Selçuklu, 03030 Afyonkarahisar",
     href: "https://www.google.com/maps/search/?api=1&query=Sel%C3%A7uklu%2C+%C5%9Eehit+Erdal+hamamc%C4%B1+cad+no%3A4%2FI%2C+03030+Afyonkarahisar+Merkez%2FAfyonkarahisar",
@@ -55,13 +55,13 @@ export default function Contact() {
             className="mb-4 font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.01em] text-brand animate-fade-in-up md:text-5xl lg:text-6xl"
             data-testid="text-contact-title"
           >
-            Visit Us
+            Bizi Ziyaret Edin
           </h2>
           <p
             className="text-base leading-relaxed text-cream/80 animate-fade-in-up stagger-2 md:text-lg"
             data-testid="text-contact-subtitle"
           >
-            We look forward to welcoming you into a calm, refined space.
+            Sakin ve özenli mekânımızda sizi ağırlamayı dört gözle bekliyoruz.
           </p>
         </div>
 
@@ -137,7 +137,7 @@ export default function Contact() {
               data-testid="button-contact-whatsapp"
             >
               <SiWhatsapp className="size-[1.15em] shrink-0" aria-hidden />
-              <span className="leading-none">Book on WhatsApp</span>
+              <span className="leading-none">WhatsApp ile Randevu</span>
             </a>
           </div>
         </div>

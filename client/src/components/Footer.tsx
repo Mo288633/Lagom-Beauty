@@ -58,13 +58,13 @@ export default function Footer({ reveal = false }: FooterProps) {
               className="mb-4 h-14 w-auto"
             />
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Luxury nail care in an elegant, sophisticated atmosphere.
+              Afyonkarahisar’da sakin, özenli bir mekânda güzellik ve bakım.
             </p>
           </div>
 
           <div>
             <h4 className="mb-4 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-foreground/70">
-              Services
+              Hizmetler
             </h4>
             <ul className="space-y-2 text-sm">
               {services.map((service) => (
@@ -83,7 +83,7 @@ export default function Footer({ reveal = false }: FooterProps) {
 
           <div>
             <h4 className="mb-4 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-foreground/70">
-              Follow Us
+              Bizi Takip Edin
             </h4>
             <div className="flex gap-4">
               <a
@@ -112,12 +112,12 @@ export default function Footer({ reveal = false }: FooterProps) {
         </div>
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-t border-border pt-3 text-[11px] leading-tight text-muted-foreground">
-          <span>&copy; {currentYear} Lagom Beauty. All rights reserved.</span>
+          <span>&copy; {currentYear} Lagom Beauty. Tüm hakları saklıdır.</span>
           <Link href="/privacy" className="transition-colors hover:text-primary">
-            Privacy Policy
+            Gizlilik Politikası
           </Link>
           <Link href="/terms" className="transition-colors hover:text-primary">
-            Terms of Service
+            Kullanım Koşulları
           </Link>
         </div>
       </div>

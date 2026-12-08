@@ -3,30 +3,30 @@ import ServicePage from "./ServicePage";
 export default function LashLift() {
   return (
     <ServicePage
-      title="Lash Lift"
-      whatsappMessage="Hi! I'd like to book a lash lift. Do you have availability this week?"
-      price="from ₺900"
-      duration="45–60 min"
+      title="Kirpik Lifting"
+      whatsappMessage="Merhaba! Kirpik lifting randevusu almak istiyorum. Bu hafta müsaitliğiniz var mı?"
+      price="başlayan ₺900"
+      duration="45–60 dk"
       image="/generated_images/service-lash-lift.jpg"
-      description="A lift that curls your natural lashes from the root, so the eyes look more open without extensions. Soft, lifted, and low-maintenance — perfect for everyday polish."
+      description="Doğal kirpiklerinizi kökten kıvırarak bakışları açan lifting; takma kirpik olmadan yumuşak, kalkık ve bakımı kolay bir görünüm."
       includes={[
-        "Lash health check & consultation",
-        "Root lift with customised curl",
-        "Optional tint for deeper definition",
-        "Aftercare kit & wear guidance",
+        "Kirpik sağlığı kontrolü ve danışmanlık",
+        "Kişiye özel kıvrımla kök lifting",
+        "Daha belirgin bakış için isteğe bağlı boyama",
+        "Bakım seti ve kullanım rehberi",
       ]}
       reviews={[
         {
           name: "Amira K.",
           initials: "AK",
           quote:
-            "From the lash lift to the quiet atmosphere, everything is done with care. I finally have a salon I look forward to returning to.",
+            "Kirpik liftinginden sakin atmosfere kadar her şey özenle yapılıyor. Artık dönmek istediğim bir salonum var.",
         },
         {
           name: "Maya T.",
           initials: "MT",
           quote:
-            "My lashes look naturally lifted for weeks. No mascara needed — and no heavy extensions.",
+            "Kirpiklerim haftalarca doğal kalkık duruyor. Maskara gerekmiyor — ağır takma kirpik de yok.",
         },
       ]}
     />
