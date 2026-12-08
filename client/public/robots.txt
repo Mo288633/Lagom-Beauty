@@ -8,4 +8,4 @@ Disallow: /admin/
 Disallow: /*.json$
 
 # Sitemap
-Sitemap: https://polishedandposh.com/sitemap.xml
+Sitemap: https://lagombeautys.com/sitemap.xml

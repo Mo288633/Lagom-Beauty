@@ -4,60 +4,99 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://polishedandposh.com/</loc>
-    <lastmod>2025-11-15</lastmod>
+    <loc>https://lagombeautys.com/</loc>
+    <lastmod>2026-03-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://polishedandposh.com/generated_images/Luxury_nail_salon_interior_hero_0ef024f0.webp</image:loc>
-      <image:title>Polished &amp; Posh - Luxury Nail Salon Interior</image:title>
+      <image:loc>https://lagombeautys.com/salon-hero.jpg</image:loc>
+      <image:title>Lagom Beauty - Salon Interior</image:title>
     </image:image>
   </url>
 
-  <!-- Services Section -->
+  <!-- Home sections -->
   <url>
-    <loc>https://polishedandposh.com/#services</loc>
-    <lastmod>2025-11-15</lastmod>
+    <loc>https://lagombeautys.com/#services</loc>
+    <lastmod>2026-03-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Gallery Section -->
   <url>
-    <loc>https://polishedandposh.com/#gallery</loc>
-    <lastmod>2025-11-15</lastmod>
+    <loc>https://lagombeautys.com/#gallery</loc>
+    <lastmod>2026-03-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Booking Section -->
   <url>
-    <loc>https://polishedandposh.com/#booking</loc>
-    <lastmod>2025-11-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Contact Section -->
-  <url>
-    <loc>https://polishedandposh.com/#contact</loc>
-    <lastmod>2025-11-15</lastmod>
+    <loc>https://lagombeautys.com/#contact</loc>
+    <lastmod>2026-03-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Privacy Policy -->
+  <!-- Service pages -->
   <url>
-    <loc>https://polishedandposh.com/privacy</loc>
-    <lastmod>2025-11-15</lastmod>
+    <loc>https://lagombeautys.com/services/gel-manicure</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lagombeautys.com/services/skincare</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lagombeautys.com/services/lash-lift</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lagombeautys.com/services/laser-hair-removal</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lagombeautys.com/services/g5-massage</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lagombeautys.com/services/passive-gymnastics</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lagombeautys.com/services/lymphatic-drainage</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Legal -->
+  <url>
+    <loc>https://lagombeautys.com/privacy</loc>
+    <lastmod>2026-03-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
-  <!-- Terms of Service -->
   <url>
-    <loc>https://polishedandposh.com/terms</loc>
-    <lastmod>2025-11-15</lastmod>
+    <loc>https://lagombeautys.com/terms</loc>
+    <lastmod>2026-03-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

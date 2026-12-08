@@ -4,11 +4,10 @@ import { ArrowLeft } from "lucide-react";
 export default function Privacy() {
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="font-serif text-2xl font-bold text-primary">
-            Polished & Posh
+          <Link href="/" className="font-serif text-2xl font-semibold text-primary">
+            Lagom Beauty
           </Link>
           <Link
             href="/"
@@ -20,16 +19,17 @@ export default function Privacy() {
         </div>
       </header>
 
-      {/* Content */}
       <main className="container mx-auto px-4 py-16 max-w-4xl">
-        <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">Privacy Policy</h1>
-        <p className="text-muted-foreground mb-8">Last updated: November 15, 2025</p>
+        <h1 className="mb-4 font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.01em] md:text-5xl">
+          Privacy Policy
+        </h1>
+        <p className="text-muted-foreground mb-8">Last updated: December 8, 2026</p>
 
         <div className="prose prose-slate max-w-none space-y-8">
           <section>
             <h2 className="font-serif text-2xl font-semibold mb-4">1. Introduction</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Welcome to Polished & Posh ("we," "our," or "us"). We are committed to protecting your personal
+              Welcome to Lagom Beauty ("we," "our," or "us"). We are committed to protecting your personal
               information and your right to privacy. This Privacy Policy explains how we collect, use, disclose,
               and safeguard your information when you visit our website and use our services.
             </p>
@@ -41,7 +41,7 @@ export default function Privacy() {
               We collect information that you provide directly to us when you:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li>Book an appointment through our website</li>
+              <li>Book an appointment by phone or in person</li>
               <li>Contact us via phone, email, or contact form</li>
               <li>Subscribe to our newsletter or promotional emails</li>
               <li>Interact with our social media pages</li>
@@ -79,10 +79,16 @@ export default function Privacy() {
               We do not sell your personal information. We may share your information with:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li><strong>Service Providers:</strong> Third-party companies that help us operate our business
-              (payment processors, email service providers, appointment scheduling systems)</li>
-              <li><strong>Legal Requirements:</strong> When required by law or to protect our rights</li>
-              <li><strong>Business Transfers:</strong> In connection with a merger, sale, or acquisition</li>
+              <li>
+                <strong>Service Providers:</strong> Third-party companies that help us operate our business
+                (payment processors, email service providers, appointment scheduling systems)
+              </li>
+              <li>
+                <strong>Legal Requirements:</strong> When required by law or to protect our rights
+              </li>
+              <li>
+                <strong>Business Transfers:</strong> In connection with a merger, sale, or acquisition
+              </li>
             </ul>
           </section>
 
@@ -98,17 +104,28 @@ export default function Privacy() {
           <section>
             <h2 className="font-serif text-2xl font-semibold mb-4">6. Your Privacy Rights</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Depending on your location, you may have the following rights:
+              Under applicable data protection laws, including Turkey&apos;s KVKK (Law No. 6698), you may have
+              the following rights:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li><strong>Access:</strong> Request a copy of the personal information we hold about you</li>
-              <li><strong>Correction:</strong> Request correction of inaccurate or incomplete information</li>
-              <li><strong>Deletion:</strong> Request deletion of your personal information</li>
-              <li><strong>Opt-Out:</strong> Unsubscribe from marketing communications at any time</li>
-              <li><strong>Data Portability:</strong> Request a copy of your data in a portable format</li>
+              <li>
+                <strong>Access:</strong> Request a copy of the personal information we hold about you
+              </li>
+              <li>
+                <strong>Correction:</strong> Request correction of inaccurate or incomplete information
+              </li>
+              <li>
+                <strong>Deletion:</strong> Request deletion of your personal information
+              </li>
+              <li>
+                <strong>Opt-Out:</strong> Unsubscribe from marketing communications at any time
+              </li>
+              <li>
+                <strong>Data Portability:</strong> Request a copy of your data in a portable format
+              </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mt-4">
-              To exercise these rights, please contact us at privacy@polishedandposh.com or call (555) 123-4567.
+              To exercise these rights, please contact us at info@lagombeautys.com or call 0530 285 42 18.
             </p>
           </section>
 
@@ -131,7 +148,7 @@ export default function Privacy() {
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">9. Children's Privacy</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">9. Children&apos;s Privacy</h2>
             <p className="text-muted-foreground leading-relaxed">
               Our services are not intended for individuals under the age of 13. We do not knowingly collect
               personal information from children. If you believe we have collected information from a child,
@@ -140,44 +157,34 @@ export default function Privacy() {
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">10. California Privacy Rights</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              California residents have specific rights under the California Consumer Privacy Act (CCPA),
-              including the right to know what personal information is collected, the right to delete personal
-              information, and the right to opt-out of the sale of personal information. We do not sell personal
-              information.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">11. Changes to This Privacy Policy</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">10. Changes to This Privacy Policy</h2>
             <p className="text-muted-foreground leading-relaxed">
               We may update this Privacy Policy from time to time. We will notify you of any changes by posting
-              the new Privacy Policy on this page and updating the "Last updated" date. We encourage you to review
-              this Privacy Policy periodically.
+              the new Privacy Policy on this page and updating the &quot;Last updated&quot; date. We encourage
+              you to review this Privacy Policy periodically.
             </p>
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold mb-4">12. Contact Us</h2>
+            <h2 className="font-serif text-2xl font-semibold mb-4">11. Contact Us</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              If you have any questions or concerns about this Privacy Policy or our privacy practices, please contact us:
+              If you have any questions or concerns about this Privacy Policy or our privacy practices, please
+              contact us:
             </p>
             <div className="bg-muted p-6 rounded-lg space-y-2">
-              <p className="font-medium">Polished & Posh</p>
-              <p className="text-muted-foreground">123 Luxury Lane</p>
-              <p className="text-muted-foreground">Beverly Hills, CA 90210</p>
-              <p className="text-muted-foreground">Phone: (555) 123-4567</p>
-              <p className="text-muted-foreground">Email: privacy@polishedandposh.com</p>
+              <p className="font-medium">Lagom Beauty</p>
+              <p className="text-muted-foreground">Şehit Erdal Hamamcı Cad. No:4/I, Selçuklu</p>
+              <p className="text-muted-foreground">03030 Afyonkarahisar, Türkiye</p>
+              <p className="text-muted-foreground">Phone: 0530 285 42 18</p>
+              <p className="text-muted-foreground">Email: info@lagombeautys.com</p>
             </div>
           </section>
         </div>
       </main>
 
-      {/* Footer */}
       <footer className="border-t py-8 mt-16">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Polished & Posh. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Lagom Beauty. All rights reserved.</p>
           <div className="flex justify-center gap-6 mt-4">
             <Link href="/privacy" className="hover:text-foreground transition-colors">
               Privacy Policy

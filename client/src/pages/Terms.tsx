@@ -4,11 +4,10 @@ import { ArrowLeft } from "lucide-react";
 export default function Terms() {
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-          <Link href="/" className="font-serif text-2xl font-bold text-primary">
-            Polished & Posh
+          <Link href="/" className="font-serif text-2xl font-semibold text-primary">
+            Lagom Beauty
           </Link>
           <Link
             href="/"
@@ -20,32 +19,33 @@ export default function Terms() {
         </div>
       </header>
 
-      {/* Content */}
       <main className="container mx-auto px-4 py-16 max-w-4xl">
-        <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">Terms of Service</h1>
-        <p className="text-muted-foreground mb-8">Last updated: November 15, 2025</p>
+        <h1 className="mb-4 font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.01em] md:text-5xl">
+          Terms of Service
+        </h1>
+        <p className="text-muted-foreground mb-8">Last updated: December 8, 2026</p>
 
         <div className="prose prose-slate max-w-none space-y-8">
           <section>
             <h2 className="font-serif text-2xl font-semibold mb-4">1. Acceptance of Terms</h2>
             <p className="text-muted-foreground leading-relaxed">
-              By accessing and using the services of Polished & Posh ("we," "our," or "us"), you accept and agree
-              to be bound by these Terms of Service. If you do not agree to these terms, please do not use our
-              services or visit our salon.
+              By accessing and using the services of Lagom Beauty (&quot;we,&quot; &quot;our,&quot; or
+              &quot;us&quot;), you accept and agree to be bound by these Terms of Service. If you do not agree
+              to these terms, please do not use our services or visit our salon.
             </p>
           </section>
 
           <section>
             <h2 className="font-serif text-2xl font-semibold mb-4">2. Services</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Polished & Posh provides luxury nail care services including but not limited to:
+              Lagom Beauty provides luxury beauty and wellness services including but not limited to:
             </p>
             <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-              <li>Classic and luxury manicures</li>
-              <li>Premium pedicures</li>
-              <li>Gel and acrylic nail applications</li>
-              <li>Custom nail art and design</li>
-              <li>Nail care treatments and spa services</li>
+              <li>Gel manicures</li>
+              <li>Skincare treatments</li>
+              <li>Lash lifts</li>
+              <li>Laser hair removal</li>
+              <li>G5 massage, passive gymnastics, and lymphatic drainage</li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mt-4">
               We reserve the right to modify, suspend, or discontinue any service at any time without prior notice.
@@ -58,8 +58,8 @@ export default function Terms() {
               <div>
                 <h3 className="font-semibold mb-2">3.1 Booking Requirements</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Appointments can be booked online, by phone, or in person. You must provide accurate contact
-                  information when booking. We reserve the right to refuse service to anyone.
+                  Appointments can be booked by phone or in person. You must provide accurate contact information
+                  when booking. We reserve the right to refuse service to anyone.
                 </p>
               </div>
               <div>
@@ -86,23 +86,23 @@ export default function Terms() {
               <div>
                 <h3 className="font-semibold mb-2">4.1 Pricing</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  All prices are listed in USD and are subject to change without notice. Prices displayed on our
-                  website, marketing materials, or in-salon are starting prices and may vary based on the
-                  complexity of the service, nail technician level, and additional products used.
+                  All prices are listed in Turkish Lira (₺) and are subject to change without notice. Prices
+                  displayed on our website, marketing materials, or in-salon are starting prices and may vary
+                  based on the complexity of the service and additional products used.
                 </p>
               </div>
               <div>
                 <h3 className="font-semibold mb-2">4.2 Payment Methods</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We accept cash, credit cards (Visa, MasterCard, American Express), and debit cards. Payment is
-                  due at the time of service unless other arrangements have been made in advance.
+                  We accept cash and major credit/debit cards. Payment is due at the time of service unless other
+                  arrangements have been made in advance.
                 </p>
               </div>
               <div>
                 <h3 className="font-semibold mb-2">4.3 Gratuity</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Gratuity is not included in service prices. Tips are appreciated and customary at 15-20% of the
-                  service price.
+                  Gratuity is not included in service prices. Tips are appreciated when you are happy with your
+                  experience.
                 </p>
               </div>
             </div>
@@ -115,16 +115,15 @@ export default function Terms() {
                 <h3 className="font-semibold mb-2">5.1 Client Responsibilities</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   You are responsible for disclosing any allergies, skin sensitivities, medical conditions, or
-                  medications that may affect nail services. We are not liable for adverse reactions if you fail
-                  to disclose relevant health information.
+                  medications that may affect treatments. We are not liable for adverse reactions if you fail to
+                  disclose relevant health information.
                 </p>
               </div>
               <div>
                 <h3 className="font-semibold mb-2">5.2 Sanitation</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We follow strict sanitation and sterilization protocols in accordance with state health
-                  regulations. All tools are properly sanitized between clients, and we use disposable items
-                  whenever possible.
+                  We follow strict sanitation and sterilization protocols. All tools are properly sanitized between
+                  clients, and we use disposable items whenever possible.
                 </p>
               </div>
               <div>
@@ -151,7 +150,7 @@ export default function Terms() {
               <div>
                 <h3 className="font-semibold mb-2">6.2 Limitation of Liability</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  To the fullest extent permitted by law, Polished & Posh shall not be liable for any indirect,
+                  To the fullest extent permitted by law, Lagom Beauty shall not be liable for any indirect,
                   incidental, special, consequential, or punitive damages resulting from the use of our services.
                   Our total liability shall not exceed the amount you paid for the specific service in question.
                 </p>
@@ -184,7 +183,7 @@ export default function Terms() {
             <h2 className="font-serif text-2xl font-semibold mb-4">8. Intellectual Property</h2>
             <p className="text-muted-foreground leading-relaxed">
               All content on our website, including text, graphics, logos, images, and software, is the property
-              of Polished & Posh or its licensors and is protected by copyright and trademark laws. You may not
+              of Lagom Beauty or its licensors and is protected by copyright and trademark laws. You may not
               reproduce, distribute, or create derivative works without our written permission.
             </p>
           </section>
@@ -193,9 +192,9 @@ export default function Terms() {
             <h2 className="font-serif text-2xl font-semibold mb-4">9. Photography and Social Media</h2>
             <p className="text-muted-foreground leading-relaxed">
               By visiting our salon, you consent to being photographed for marketing and promotional purposes
-              unless you explicitly opt out. We may share photos of nail work (without identifying information)
-              on our website and social media channels. If you do not wish to be photographed, please inform
-              your technician.
+              unless you explicitly opt out. We may share photos of our work (without identifying information) on
+              our website and social media channels. If you do not wish to be photographed, please inform your
+              technician.
             </p>
           </section>
 
@@ -242,9 +241,9 @@ export default function Terms() {
           <section>
             <h2 className="font-serif text-2xl font-semibold mb-4">13. Governing Law</h2>
             <p className="text-muted-foreground leading-relaxed">
-              These Terms of Service shall be governed by and construed in accordance with the laws of the State
-              of California, without regard to its conflict of law provisions. Any disputes arising from these
-              terms or your use of our services shall be resolved in the courts of Los Angeles County, California.
+              These Terms of Service shall be governed by and construed in accordance with the laws of the Republic
+              of Türkiye. Any disputes arising from these terms or your use of our services shall be resolved in
+              the courts of Afyonkarahisar, Türkiye.
             </p>
           </section>
 
@@ -263,27 +262,26 @@ export default function Terms() {
               If you have any questions about these Terms of Service, please contact us:
             </p>
             <div className="bg-muted p-6 rounded-lg space-y-2">
-              <p className="font-medium">Polished & Posh</p>
-              <p className="text-muted-foreground">123 Luxury Lane</p>
-              <p className="text-muted-foreground">Beverly Hills, CA 90210</p>
-              <p className="text-muted-foreground">Phone: (555) 123-4567</p>
-              <p className="text-muted-foreground">Email: info@polishedandposh.com</p>
+              <p className="font-medium">Lagom Beauty</p>
+              <p className="text-muted-foreground">Şehit Erdal Hamamcı Cad. No:4/I, Selçuklu</p>
+              <p className="text-muted-foreground">03030 Afyonkarahisar, Türkiye</p>
+              <p className="text-muted-foreground">Phone: 0530 285 42 18</p>
+              <p className="text-muted-foreground">Email: info@lagombeautys.com</p>
             </div>
           </section>
 
           <section className="bg-muted p-6 rounded-lg">
             <p className="text-sm text-muted-foreground leading-relaxed">
-              <strong>Acknowledgment:</strong> By using our services, you acknowledge that you have read, understood,
-              and agree to be bound by these Terms of Service.
+              <strong>Acknowledgment:</strong> By using our services, you acknowledge that you have read,
+              understood, and agree to be bound by these Terms of Service.
             </p>
           </section>
         </div>
       </main>
 
-      {/* Footer */}
       <footer className="border-t py-8 mt-16">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Polished & Posh. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Lagom Beauty. All rights reserved.</p>
           <div className="flex justify-center gap-6 mt-4">
             <Link href="/privacy" className="hover:text-foreground transition-colors">
               Privacy Policy

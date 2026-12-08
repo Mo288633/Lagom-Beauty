@@ -76,14 +76,6 @@ export const trackEvent = ({
 
 // Predefined event tracking functions for common actions
 
-export const trackBookingSubmit = (service: string): void => {
-  trackEvent({
-    action: 'booking_submit',
-    category: 'Engagement',
-    label: service,
-  });
-};
-
 export const trackServiceView = (serviceName: string): void => {
   trackEvent({
     action: 'service_view',

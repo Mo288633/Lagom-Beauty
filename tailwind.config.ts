@@ -22,6 +22,9 @@ const config: Config = {
         "popover-foreground": "hsl(var(--popover-foreground) / <alpha-value>)",
         primary: "hsl(var(--primary) / <alpha-value>)",
         "primary-foreground": "hsl(var(--primary-foreground) / <alpha-value>)",
+        brand: "hsl(var(--brand) / <alpha-value>)",
+        navy: "hsl(var(--navy) / <alpha-value>)",
+        cream: "hsl(var(--cream) / <alpha-value>)",
         secondary: "hsl(var(--secondary) / <alpha-value>)",
         "secondary-foreground":
           "hsl(var(--secondary-foreground) / <alpha-value>)",

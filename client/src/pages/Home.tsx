@@ -1,22 +1,23 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
-import Gallery from "@/components/Gallery";
-import Booking from "@/components/Booking";
+import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 export default function Home() {
   return (
-    <div className="min-h-screen">
+    <div className="relative min-h-screen">
       <Header />
-      <main>
-        <Hero />
-        <Services />
-        <Gallery />
-        <Booking />
+      <main className="relative z-10">
+        {/* Opaque shell so the fixed footer can't show through upper sections */}
+        <div className="relative bg-background">
+          <Hero />
+          <Services />
+          <Testimonials />
+        </div>
         <Contact />
       </main>
-      <Footer />
+      <Footer reveal />
     </div>
   );
 }
