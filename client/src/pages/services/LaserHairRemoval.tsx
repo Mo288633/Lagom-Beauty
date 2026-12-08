@@ -15,18 +15,21 @@ export default function LaserHairRemoval() {
         "Soğutma ve yatıştırıcı sonrası bakım",
         "Aşamalı azalma için tedavi planı",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Yasmin B.",
-          initials: "YB",
-          quote:
-            "Profesyonel ve dikkatli. Her seans rahat geçiyor; yeniden çıkışlar şimdiden azaldı.",
+          question: "Kaç seans gerekir?",
+          answer:
+            "Bölgeye, tüy rengine ve yoğunluğa göre genellikle 6–8 seans planlanır. Sonuçlar aşamalıdır; aralıklar danışmanlıkta netleştirilir.",
         },
         {
-          name: "Dina S.",
-          initials: "DS",
-          quote:
-            "Açık açıklamalar, nazik teknik ve seriyi değerli kılan sonuçlar.",
+          question: "Seans öncesi nelere dikkat etmeliyim?",
+          answer:
+            "İşlemden 24–48 saat önce bölgeyi jilet ile tıraş edin; ağda veya epilatör kullanmayın. Yoğun güneşlenme ve solaryumdan kaçının.",
+        },
+        {
+          question: "Acı verir mi?",
+          answer:
+            "Hafif bir ısı veya lastik çarpma hissi olabilir. Soğutma ve ayarlarla konfor artırılır; çoğu kişi seansları rahat tolere eder.",
         },
       ]}
     />

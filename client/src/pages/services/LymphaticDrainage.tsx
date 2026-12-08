@@ -15,18 +15,21 @@ export default function LymphaticDrainage() {
         "İhtiyaca göre yüz, boyun veya vücut çalışması",
         "Nemlenme ve sonrası bakım rehberi",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Farah M.",
-          initials: "FM",
-          quote:
-            "Aynı akşam yüzüm daha az şişkin görünüyordu. Yumuşak teknik, derinlemesine rahatlatıcı atmosfer.",
+          question: "Lenf drenajı ne zaman tercih edilir?",
+          answer:
+            "Şişkinlik, seyahat sonrası ağırlık hissi veya yüz/vücutta hafif ödem şikayetlerinde sık tercih edilir. Yumuşak baskı ile dolaşımı desteklemeyi hedefler.",
         },
         {
-          name: "Olivia P.",
-          initials: "OP",
-          quote:
-            "Seyahat sonrası şişkinlik için geldim, daha hafif hissederek çıktım. Düzenli ritüelim olacak.",
+          question: "Seans sonrası nasıl hissederim?",
+          answer:
+            "Çoğu kişi daha hafif ve sakin hisseder. Bol su içmek önerilir; aynı gün ağır egzersiz veya alkol yerine dinlenme tercih edilir.",
+        },
+        {
+          question: "Ne sıklıkla yaptırmalıyım?",
+          answer:
+            "İlk dönemde haftada 1 seans, ardından ihtiyaca göre 2–4 haftada bir sürdürülebilir. Hedefinize göre planı birlikte oluştururuz.",
         },
       ]}
     />

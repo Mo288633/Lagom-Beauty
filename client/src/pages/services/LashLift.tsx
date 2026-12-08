@@ -15,18 +15,21 @@ export default function LashLift() {
         "Daha belirgin bakış için isteğe bağlı boyama",
         "Bakım seti ve kullanım rehberi",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Amira K.",
-          initials: "AK",
-          quote:
-            "Kirpik liftinginden sakin atmosfere kadar her şey özenle yapılıyor. Artık dönmek istediğim bir salonum var.",
+          question: "Kirpik lifting ne kadar sürer?",
+          answer:
+            "Doğal kirpik döngüsüne bağlı olarak genellikle 6–8 hafta etkisini korur. Düzenli bakım ve yumuşak temizlik sonucu uzatır.",
         },
         {
-          name: "Maya T.",
-          initials: "MT",
-          quote:
-            "Kirpiklerim haftalarca doğal kalkık duruyor. Maskara gerekmiyor — ağır takma kirpik de yok.",
+          question: "İşlem sonrası neler yapmamalıyım?",
+          answer:
+            "İlk 24 saatte su, buhar, sauna ve yağ bazlı ürünlerden uzak durun. Kirpikleri ovuşturmayın; verilen bakım yağlarını önerildiği şekilde kullanın.",
+        },
+        {
+          question: "Takma kirpik veya maskara kullanabilir miyim?",
+          answer:
+            "Lifting sonrası ağır takma kirpik önerilmez. Gerekirse su bazlı, yağsız maskara tercih edin; yağ içeren ürünler kıvrımı erken açabilir.",
         },
       ]}
     />

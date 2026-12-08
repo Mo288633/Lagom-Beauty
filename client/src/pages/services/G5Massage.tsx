@@ -15,18 +15,21 @@ export default function G5Massage() {
         "Dolaşımı destekleyen ritmik teknik",
         "Gerektiğinde hafif esneme veya soğuma",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Rana F.",
-          initials: "RF",
-          quote:
-            "Tek seanstan sonra omuzlarım belirgin şekilde rahatladı. Güçlü ama hiç rahatsız etmedi.",
+          question: "G5 masaj ne işe yarar?",
+          answer:
+            "Titreşimli cihazla kas sertliğini yumuşatır, dolaşımı destekler ve özellikle sırt, boyun, bacak gibi bölgelerde hafiflik hissi bırakır.",
         },
         {
-          name: "Hana W.",
-          initials: "HW",
-          quote:
-            "Hafta ortası için mükemmel bir yenilenme. Hızlı, etkili; sırtım hafiflemiş hissederek çıktım.",
+          question: "Kimler için uygun değil?",
+          answer:
+            "Açık yarası, aktif enfeksiyonu veya doktor kısıtlaması olanlarda uygulanmaz. Hamilelikte veya özel sağlık durumunda önce danışmanlık önerilir.",
+        },
+        {
+          question: "Ne sıklıkla yaptırabilirim?",
+          answer:
+            "Yoğun tempo veya spor sonrası için haftada 1–2 kez tercih edilebilir. İlk seans sonrası vücudunuzun yanıtına göre aralık birlikte ayarlanır.",
         },
       ]}
     />

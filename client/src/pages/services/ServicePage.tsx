@@ -1,5 +1,6 @@
+import { useState } from "react";
 import { Link } from "wouter";
-import { ArrowLeft, Check, Clock, Star } from "lucide-react";
+import { ArrowLeft, Check, ChevronDown, Clock } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 
 const WHATSAPP_NUMBER = "905302854218";
@@ -8,11 +9,9 @@ function whatsappBookUrl(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
-export type ServiceReview = {
-  name: string;
-  initials: string;
-  rating?: number;
-  quote: string;
+export type ServiceFaq = {
+  question: string;
+  answer: string;
 };
 
 export type ServicePageProps = {
@@ -23,23 +22,46 @@ export type ServicePageProps = {
   image: string;
   imageAlt?: string;
   includes: string[];
-  reviews?: ServiceReview[];
+  faqs?: ServiceFaq[];
   whatsappMessage: string;
 };
 
-function StarRating({ rating = 5 }: { rating?: number }) {
+function FaqItem({
+  question,
+  answer,
+  open,
+  onToggle,
+}: ServiceFaq & { open: boolean; onToggle: () => void }) {
   return (
-    <div className="flex items-center gap-0.5" aria-label={`5 üzerinden ${rating} yıldız`}>
-      {Array.from({ length: 5 }, (_, i) => (
-        <Star
-          key={i}
-          className={`h-3.5 w-3.5 ${
-            i < rating
-              ? "fill-primary text-primary"
-              : "fill-transparent text-primary/30"
+    <div className="rounded-2xl bg-card shadow-[0_1px_0_rgba(42,33,24,0.04)] ring-1 ring-border/60">
+      <button
+        type="button"
+        onClick={onToggle}
+        className="flex w-full items-start justify-between gap-4 px-5 py-4 text-left md:px-6 md:py-5"
+        aria-expanded={open}
+        data-testid={`faq-${question.slice(0, 24).toLowerCase().replace(/\s+/g, "-")}`}
+      >
+        <span className="text-[0.95rem] font-semibold leading-snug text-foreground">
+          {question}
+        </span>
+        <ChevronDown
+          className={`mt-0.5 h-4 w-4 shrink-0 text-primary transition-transform duration-200 ${
+            open ? "rotate-180" : ""
           }`}
+          aria-hidden
         />
-      ))}
+      </button>
+      <div
+        className={`grid transition-[grid-template-rows] duration-200 ease-out ${
+          open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+        }`}
+      >
+        <div className="overflow-hidden">
+          <p className="px-5 pb-4 text-sm leading-relaxed text-muted-foreground md:px-6 md:pb-5">
+            {answer}
+          </p>
+        </div>
+      </div>
     </div>
   );
 }
@@ -52,9 +74,11 @@ export default function ServicePage({
   image,
   imageAlt,
   includes,
-  reviews = [],
+  faqs = [],
   whatsappMessage,
 }: ServicePageProps) {
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+
   return (
     <div className="relative min-h-screen bg-background text-foreground">
       <div className="mx-auto w-full max-w-lg pb-36 md:max-w-2xl md:pb-40 lg:max-w-3xl">
@@ -133,40 +157,24 @@ export default function ServicePage({
             </ul>
           </section>
 
-          {/* Reviews */}
-          {reviews.length > 0 && (
+          {/* FAQs */}
+          {faqs.length > 0 && (
             <section className="mt-12 animate-fade-in-up stagger-3 md:mt-14">
               <h2 className="font-serif text-2xl font-semibold leading-snug tracking-[-0.01em] text-foreground md:text-[1.75rem]">
-                Müşteri Yorumları
+                Sıkça Sorulan Sorular
               </h2>
 
-              <div className="mt-5 space-y-4 md:mt-6 md:space-y-5">
-                {reviews.map((review) => (
-                  <article
-                    key={`${review.name}-${review.quote.slice(0, 24)}`}
-                    className="rounded-2xl bg-card p-5 shadow-[0_1px_0_rgba(42,33,24,0.04)] ring-1 ring-border/60 md:p-6"
-                    data-testid={`review-${review.initials.toLowerCase()}`}
-                  >
-                    <div className="flex items-start gap-4">
-                      <div
-                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary/15 font-serif text-sm font-semibold text-primary"
-                        aria-hidden
-                      >
-                        {review.initials}
-                      </div>
-                      <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-                          <h3 className="text-[0.95rem] font-semibold text-foreground">
-                            {review.name}
-                          </h3>
-                          <StarRating rating={review.rating ?? 5} />
-                        </div>
-                        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                          {review.quote}
-                        </p>
-                      </div>
-                    </div>
-                  </article>
+              <div className="mt-5 space-y-3 md:mt-6 md:space-y-4">
+                {faqs.map((faq, index) => (
+                  <FaqItem
+                    key={faq.question}
+                    question={faq.question}
+                    answer={faq.answer}
+                    open={openIndex === index}
+                    onToggle={() =>
+                      setOpenIndex((current) => (current === index ? null : index))
+                    }
+                  />
                 ))}
               </div>
             </section>

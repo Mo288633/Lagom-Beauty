@@ -15,18 +15,21 @@ export default function GelManicure() {
         "Kutikül yağı ile bitiş ve kalıcı parlaklık",
         "Daha uzun dayanıklılık için bakım önerileri",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Elena M.",
-          initials: "EM",
-          quote:
-            "Her ziyaret acele edilmeden geçiyor. Jel manikürüm çok güzel dayandı; mekân o kadar sakin ki çıkarken kendimi yenilenmiş hissediyorum.",
+          question: "Jel manikür ne kadar dayanır?",
+          answer:
+            "Uygun bakımla genellikle 2–3 hafta parlak ve düzgün kalır. Günlük işler, el kremi kullanımı ve tırnak kenarlarına dikkat etmek dayanıklılığı uzatır.",
         },
         {
-          name: "Nora A.",
-          initials: "NA",
-          quote:
-            "Temiz çizgiler, kusursuz bitiş ve renk tam iki hafta dayandı. Tam istediğim gibiydi.",
+          question: "Randevuya nasıl hazırlanmalıyım?",
+          answer:
+            "Eski jeli kendiniz sökmeyin; tırnak yüzeyini zedeleyebilir. Temiz ellerle gelmeniz yeterli — şekil ve renk seçimini seans başında birlikte netleştiririz.",
+        },
+        {
+          question: "Jel çıkarma işlemi zararlı mı?",
+          answer:
+            "Doğru teknikle yumuşatılarak çıkarıldığında tırnak yatağı korunur. Sert kazıma veya zorlama önerilmez; bir sonraki seansınızda güvenli çıkarma da yapılabilir.",
         },
       ]}
     />

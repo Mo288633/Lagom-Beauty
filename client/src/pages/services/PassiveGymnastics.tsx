@@ -15,18 +15,21 @@ export default function PassiveGymnastics() {
         "Sıkı bölgelerde nazik mobilizasyon",
         "Daha derin gevşeme için nefes yönlendirmesi",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Leila C.",
-          initials: "LC",
-          quote:
-            "Hiçbir şey yapmadan daha açık ve esnek hissettim. Şaşırtıcı derecede yenileyici.",
+          question: "Pasif jimnastik aktif egzersiz midir?",
+          answer:
+            "Hayır. Siz gevşerken hareket terapist tarafından desteklenir; zorlayıcı bir antrenman değil, nazik mobilizasyon ve esneklik çalışmasıdır.",
         },
         {
-          name: "Sara N.",
-          initials: "SN",
-          quote:
-            "Uzun masa başı günlerinden sonra ideal. Seans sonunda kalça ve sırtım çok daha rahat hareket etti.",
+          question: "Masa başı çalışanlar için faydalı mı?",
+          answer:
+            "Evet. Uzun oturuş sonrası boyun, omuz, kalça ve sırt bölgelerindeki sertliği azaltmaya yardımcı olur; seans sonunda hareket daha rahat hissedilir.",
+        },
+        {
+          question: "Rahatsızlık veya ağrı hisseder miyim?",
+          answer:
+            "Hareketler sizin sınırınıza göre ayarlanır. Hafif gerilme normaldir; keskin ağrı olursa hemen bildirmeniz yeterlidir — tempo ve açı uyarlanır.",
         },
       ]}
     />

@@ -15,18 +15,21 @@ export default function Skincare() {
         "Özel maske ve hedefli serumlar",
         "Nemlendirici bitiş ve SPF rehberliği",
       ]}
-      reviews={[
+      faqs={[
         {
-          name: "Sofia R.",
-          initials: "SR",
-          quote:
-            "Cilt bakımı düşünceli ve hassastı. Aynı gün cildim daha net göründü, hiçbir sert his bırakmadı.",
+          question: "Hangi sıklıkla cilt bakımı yaptırmalıyım?",
+          answer:
+            "Çoğu kişi için 4–6 haftada bir yeterlidir. Cilt tipinize, mevsime ve hedeflerinize göre aralığı birlikte netleştiririz.",
         },
         {
-          name: "Layla H.",
-          initials: "LH",
-          quote:
-            "Nazik ama etkili. Cildim günlerce sakin ve nemli kaldı — bir sonraki randevumu şimdiden aldım.",
+          question: "Hassas cildim için uygun mu?",
+          answer:
+            "Evet. Seans başında cilt değerlendirmesi yapılır; peeling ve aktifler cildinizin toleransına göre seçilir. Kızarıklık veya tahriş riski mümkün olduğunca düşük tutulur.",
+        },
+        {
+          question: "Bakımdan sonra nelere dikkat etmeliyim?",
+          answer:
+            "İlk 24 saatte yoğun peeling, yeni asit ürünler ve uzun güneş maruziyetinden kaçının. Nemlendirici ve SPF kullanımı önerilir; detaylı bakım planını seans sonunda paylaşıyoruz.",
         },
       ]}
     />
