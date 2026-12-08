@@ -111,16 +111,14 @@ export default function Footer({ reveal = false }: FooterProps) {
           </div>
         </div>
 
-        <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {currentYear} Lagom Beauty. All rights reserved.</p>
-          <div className="mt-4 flex justify-center gap-6">
-            <Link href="/privacy" className="transition-colors hover:text-primary">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="transition-colors hover:text-primary">
-              Terms of Service
-            </Link>
-          </div>
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-t border-border pt-3 text-[11px] leading-tight text-muted-foreground">
+          <span>&copy; {currentYear} Lagom Beauty. All rights reserved.</span>
+          <Link href="/privacy" className="transition-colors hover:text-primary">
+            Privacy Policy
+          </Link>
+          <Link href="/terms" className="transition-colors hover:text-primary">
+            Terms of Service
+          </Link>
         </div>
       </div>
     </footer>
